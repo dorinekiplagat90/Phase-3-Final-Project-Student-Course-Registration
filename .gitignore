@@ -1,0 +1,41 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+venv/
+ENV/
+.venv/
+
+# SQLite database file
+students.db
+
+# Local development settings
+*.sqlite3
+*.db
+
+# VSCode settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# Logs
+*.log
+
+# MacOS files
+.DS_Store
+
+# Python compiled files
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Cache
+.cache/
+*.pytest_cache/
